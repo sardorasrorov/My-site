@@ -1,0 +1,197 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+header {
+    width: 100%;
+    box-shadow: 0 0 8px gray;
+    padding: 30px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    background-color: #fff;
+    z-index: 222;
+}
+
+header nav {
+    width: 1108px;
+    margin: auto;
+}
+
+header nav ul {
+    display: inline-block;
+    vertical-align: middle;
+}
+
+header nav ul li {
+    display: inline-block;
+    vertical-align: middle;
+}
+
+header nav ul.right {
+    float: right;
+}
+
+header nav ul li a {
+    display: inline-block;
+    margin: 0 15px;
+    text-decoration: none;
+    color: #9e9aa8;
+    font-weight: 900;
+}
+
+header nav ul a.logo {
+    font-size: 25px;
+    color: black;
+}
+
+.btn {
+    border: none;
+    background-color: #2bd0d0;
+    padding: 12px 24px;
+    border-radius: 28px;
+    color: white;
+    font-weight: bolder;
+}
+
+section {
+    width: 100%;
+    padding: 150px 20px 20px    ;
+}
+
+section .section__wrapper {
+    width: 1108px;
+    margin: auto;
+}
+
+section .section__wrapper .section__item {
+    width: 49%;
+    display: inline-block;
+    vertical-align: middle;
+}
+
+section .section__wrapper .section__item img {
+    width: 100%;
+}
+
+form {
+    width: 1108;
+    background-color: #3A3054;
+    margin: auto;
+    padding: 30px;
+    border-radius: 10px;
+    position: relative;
+    top: 50px;
+
+}
+
+form input {
+    width: 85%;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+form .btn {
+    border-radius: 10px;
+    padding: 15px;
+    width: 14%;
+}
+
+main {
+    background-color: rgb(242, 251, 255);
+    padding: 150px 20px 20px;
+}
+
+main .main__wrapper {
+    width: 1108px;
+    margin: auto;
+    
+    text-align: center;
+}
+
+main .main__wrapper .main__card {
+    background-color: white;
+    width: 30%;
+    display: inline-block;
+    box-shadow: 0 0 8px gainsboro;
+    margin: 30px 1%;
+    padding: 0 25px 25px;
+    text-align: left;
+    position: relative;
+}
+
+main .main__wrapper .main__card span {
+    display: inline-block;
+    padding: 20px;
+    background-color: #3A3054;
+    border-radius: 50%;
+    position: relative;
+    top: -40px;
+}
+
+main .main__wrapper .main__card.second {
+    top: 50px;
+}
+
+main .main__wrapper .main__card.thrid {
+    top: 100px;
+}
+
+.boost {
+    width: 100%;
+    padding: 60px 40px;
+    background-color: #3A3054;
+    text-align: center;
+    color: white;
+}
+
+footer {
+    width: 100%;
+    background-color: #232127;
+    color: white;
+    padding: 40px20px;
+}
+
+footer .footer__wrapper {
+    width: 1108px;
+    margin: auto;
+}
+
+footer .footer__wrapper .footer__card {
+    width: 19%;
+    display: inline-block;
+    vertical-align: top;
+}
+
+footer .footer__wrapper .footer__card h2 {
+    font-size: 32px;
+}
+
+footer .footer__wrapper .footer__card h3 {
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+footer .footer__wrapper .footer__card ul {
+    list-style: none;
+}
+
+footer .footer__wrapper .footer__card ul li a {
+    text-decoration: none;
+    color: #BFBFBF;
+}
+
+footer .footer__wrapper .footer__card .social a {
+text-decoration: none;
+color: white;
+display: inline-block;
+margin: 0 5px;
+font-size: 22px;
+
+}
